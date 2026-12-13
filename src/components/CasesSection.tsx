@@ -1,4 +1,3 @@
-import { Film } from "lucide-react";
 import type { Dictionary } from "@/i18n/types";
 import { BeforeAfterSlider } from "./BeforeAfterSlider";
 
@@ -69,48 +68,6 @@ export function CasesSection({ dict }: CasesSectionProps) {
               </div>
             </article>
           ))}
-        </div>
-
-        {/* Live Workshop Video Reels (lazy-loaded via preload="none") */}
-        <div className="mt-16 border-t border-white/10 pt-14">
-          <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
-            <div>
-              <div className="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-sky-400 uppercase">
-                <Film className="h-4 w-4" aria-hidden="true" />
-                <span>{dict.cases.videosTitle}</span>
-              </div>
-              <p className="mt-2 text-sm text-slate-300">
-                {dict.cases.videosSubtitle}
-              </p>
-            </div>
-          </div>
-
-          <div className="mt-6 grid gap-5 sm:grid-cols-3">
-            {dict.cases.videos.map((vid) => (
-              <div
-                key={vid.id}
-                className="overflow-hidden rounded-2xl border border-white/10 bg-[#111520]"
-              >
-                <div className="relative aspect-[9/14] w-full bg-black">
-                  <video
-                    controls
-                    playsInline
-                    preload="none"
-                    poster={vid.posterSrc}
-                    className="h-full w-full object-cover"
-                  >
-                    <source src={vid.videoSrc} type="video/mp4" />
-                  </video>
-                </div>
-                <div className="p-4">
-                  <h3 className="text-sm font-bold text-white">{vid.title}</h3>
-                  <p className="mt-1 text-xs leading-relaxed text-slate-400">
-                    {vid.caption}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
     </section>

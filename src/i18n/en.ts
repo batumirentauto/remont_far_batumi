@@ -312,31 +312,6 @@ export const en: Dictionary = {
         afterImage: "/images/cases/w212-after.webp",
       },
     ],
-    videosTitle: "Live Videos from the Batumi Workshop",
-    videosSubtitle: "Short, unedited clips of finished headlights.",
-    videos: [
-      {
-        id: "vid-gl",
-        title: "Mercedes-Benz GL — After Resealing",
-        caption: "Dry, clear headlight after removing heavy condensation",
-        videoSrc: "/videos/gl-defogged.mp4",
-        posterSrc: "/images/cases/gl-condensation-after.webp",
-      },
-      {
-        id: "vid-kia",
-        title: "Kia Rio X — Restored DRLs",
-        caption: "Even, bright daytime running lights on both sides",
-        videoSrc: "/videos/kia-drl.mp4",
-        posterSrc: "/images/cases/kia-drl-after.webp",
-      },
-      {
-        id: "vid-cls",
-        title: "Mercedes-Benz CLS — Crystal-Clear Lenses",
-        caption: "Result of restoring heavily oxidized headlights",
-        videoSrc: "/videos/cls-restored.mp4",
-        posterSrc: "/images/cases/cls-lens-after.webp",
-      },
-    ],
   },
   master: {
     eyebrow: "Personal Craftsmanship",

@@ -312,31 +312,6 @@ export const ka: Dictionary = {
         afterImage: "/images/cases/w212-after.webp",
       },
     ],
-    videosTitle: "ცოცხალი ვიდეოები ბათუმის სახელოსნოდან",
-    videosSubtitle: "მზა ნამუშევრების მოკლე ვიდეოები ფილტრების გარეშე.",
-    videos: [
-      {
-        id: "vid-gl",
-        title: "Mercedes-Benz GL — გადაფუთვის შემდეგ",
-        caption: "მშრალი და სუფთა ფარა ძლიერი დაორთქვლის მოშორების შემდეგ",
-        videoSrc: "/videos/gl-defogged.mp4",
-        posterSrc: "/images/cases/gl-condensation-after.webp",
-      },
-      {
-        id: "vid-kia",
-        title: "Kia Rio X — აღდგენილი DRL",
-        caption: "დღის განათების თანაბარი ნათება ორივე ფარზე",
-        videoSrc: "/videos/kia-drl.mp4",
-        posterSrc: "/images/cases/kia-drl-after.webp",
-      },
-      {
-        id: "vid-cls",
-        title: "Mercedes-Benz CLS — სუფთა მინები",
-        caption: "ძლიერად დაბურული ფარების აღდგენის შედეგი",
-        videoSrc: "/videos/cls-restored.mp4",
-        posterSrc: "/images/cases/cls-lens-after.webp",
-      },
-    ],
   },
   master: {
     eyebrow: "პირადი პასუხისმგებლობა",

@@ -26,14 +26,6 @@ export interface CaseItem {
   afterImage: string;
 }
 
-export interface VideoReelItem {
-  id: string;
-  title: string;
-  caption: string;
-  videoSrc: string;
-  posterSrc: string;
-}
-
 export interface FaqItem {
   question: string;
   answer: string;
@@ -124,9 +116,6 @@ export interface Dictionary {
     beforeLabel: string;
     afterLabel: string;
     items: CaseItem[];
-    videosTitle: string;
-    videosSubtitle: string;
-    videos: VideoReelItem[];
   };
   master: {
     eyebrow: string;

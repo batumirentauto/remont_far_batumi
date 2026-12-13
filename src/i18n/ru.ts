@@ -313,31 +313,6 @@ export const ru: Dictionary = {
         afterImage: "/images/cases/w212-after.webp",
       },
     ],
-    videosTitle: "Живые видео из мастерской в Батуми",
-    videosSubtitle: "Короткие ролики готовых фар без фильтров и монтажа.",
-    videos: [
-      {
-        id: "vid-gl",
-        title: "Mercedes-Benz GL — после перепаковки",
-        caption: "Сухая прозрачная фара после устранения сильного запотевания",
-        videoSrc: "/videos/gl-defogged.mp4",
-        posterSrc: "/images/cases/gl-condensation-after.webp",
-      },
-      {
-        id: "vid-kia",
-        title: "Kia Rio X — восстановленные ДХО",
-        caption: "Равномерный яркий свет ходовых огней на обеих фарах",
-        videoSrc: "/videos/kia-drl.mp4",
-        posterSrc: "/images/cases/kia-drl-after.webp",
-      },
-      {
-        id: "vid-cls",
-        title: "Mercedes-Benz CLS — кристальные стёкла",
-        caption: "Результат восстановления сильно помутневших фар",
-        videoSrc: "/videos/cls-restored.mp4",
-        posterSrc: "/images/cases/cls-lens-after.webp",
-      },
-    ],
   },
   master: {
     eyebrow: "Личная ответственность",
