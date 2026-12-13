@@ -43,15 +43,12 @@ export const SITE_CONFIG = {
     schemaOpeningHours: "Mo-Sa 10:00-18:00",
   },
   contacts: {
-    // Update with Vladimir's real phone & handles before production deploy
-    phoneDisplay: process.env.NEXT_PUBLIC_PHONE_DISPLAY || "+995 5XX XX XX XX",
-    phoneHref: process.env.NEXT_PUBLIC_PHONE_HREF || "tel:+995500000000",
+    phoneDisplay: process.env.NEXT_PUBLIC_PHONE_DISPLAY || "+995 591 66 61 77",
+    phoneHref: process.env.NEXT_PUBLIC_PHONE_HREF || "tel:+995591666177",
     whatsappHref:
-      process.env.NEXT_PUBLIC_WHATSAPP_URL ||
-      "https://wa.me/995500000000",
+      process.env.NEXT_PUBLIC_WHATSAPP_URL || "https://wa.me/995591666177",
     telegramHref:
-      process.env.NEXT_PUBLIC_TELEGRAM_URL ||
-      "https://t.me/batumi_headlights",
+      process.env.NEXT_PUBLIC_TELEGRAM_URL || "https://t.me/Georgia_vov",
     instagramHref:
       process.env.NEXT_PUBLIC_INSTAGRAM_URL ||
       "https://instagram.com/batumi_headlights",
