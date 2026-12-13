@@ -24,6 +24,7 @@ export function StructuredData({ lang, dict }: StructuredDataProps) {
       streetAddress: SITE_CONFIG.address.streetAddress,
       addressLocality: SITE_CONFIG.address.city,
       addressRegion: SITE_CONFIG.address.region,
+      postalCode: SITE_CONFIG.address.postalCode,
       addressCountry: SITE_CONFIG.address.countryCode,
     },
     geo: {

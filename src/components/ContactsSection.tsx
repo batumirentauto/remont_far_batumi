@@ -149,7 +149,7 @@ export function ContactsSection({ lang, dict }: ContactsSectionProps) {
           <div className="overflow-hidden rounded-3xl border border-white/10 bg-[#111520] lg:col-span-7">
             <iframe
               title={SITE_CONFIG.address[lang]}
-              src={SITE_CONFIG.contacts.googleMapsEmbedUrl}
+              src={`${SITE_CONFIG.contacts.googleMapsEmbedUrl}&hl=${lang}`}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               className="h-[340px] w-full border-0 lg:h-full lg:min-h-[420px]"

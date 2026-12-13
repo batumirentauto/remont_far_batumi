@@ -24,16 +24,18 @@ export const SITE_CONFIG = {
   basePriceGel: 350,
   warrantyMonths: 12,
   address: {
-    ru: "Батуми, ул. Михаила Джавахишвили, 39",
-    ka: "ბათუმი, მიხეილ ჯავახიშვილის ქ. 39",
-    en: "39 Mikheil Javakhishvili St, Batumi, Georgia",
-    streetAddress: "39 Mikheil Javakhishvili St",
+    ru: "Батуми, ул. Михаила Джавахишвили, 39 (6400)",
+    ka: "ბათუმი, მ. ჯავახიშვილის ქუჩა 39 (6400)",
+    en: "39 Michael Javahishvili St, 6400 Batumi, Georgia",
+    streetAddress: "39 Michael Javahishvili St",
+    postalCode: "6400",
+    plusCode: "8HH3JJ3C+Q3",
     city: "Batumi",
     region: "Adjara",
     countryCode: "GE",
     coordinates: {
-      lat: 41.6416,
-      lng: 41.6295,
+      lat: 41.6044034,
+      lng: 41.6202205,
     },
   },
   hours: {
@@ -54,8 +56,8 @@ export const SITE_CONFIG = {
       "https://instagram.com/batumi_headlights",
     googleMapsHref:
       process.env.NEXT_PUBLIC_GOOGLE_MAPS_URL ||
-      "https://www.google.com/maps/search/?api=1&query=Mikheil+Javakhishvili+St+39,+Batumi,+Georgia",
+      "https://www.google.com/maps/search/?api=1&query=41.6044034,41.6202205",
     googleMapsEmbedUrl:
-      "https://maps.google.com/maps?q=Mikheil%20Javakhishvili%2039%2C%20Batumi%2C%20Georgia&t=&z=16&ie=UTF8&iwloc=&output=embed",
+      "https://maps.google.com/maps?q=41.6044034,41.6202205&z=17&output=embed",
   },
 } as const;
