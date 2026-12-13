@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { CalendarCheck2 } from "lucide-react";
 import type { Dictionary } from "@/i18n/types";
 
@@ -46,6 +47,32 @@ export function Process({ dict }: ProcessProps) {
             </li>
           ))}
         </ol>
+
+        {/* Real workshop bench & cutoff photos */}
+        <div className="mt-8 grid gap-5 md:grid-cols-2">
+          {dict.process.gallery.map((photo) => (
+            <figure
+              key={photo.image}
+              className="overflow-hidden rounded-2xl border border-white/10 bg-[#111520]"
+            >
+              <div className="relative aspect-[4/3] w-full">
+                <Image
+                  src={photo.image}
+                  alt={photo.title}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
+              </div>
+              <figcaption className="p-4 sm:p-5">
+                <p className="text-sm font-bold text-white">{photo.title}</p>
+                <p className="mt-1 text-xs leading-relaxed text-slate-400">
+                  {photo.caption}
+                </p>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
 
         <div className="mt-8 rounded-2xl border border-white/10 bg-[#171c2b] p-6 sm:flex sm:items-center sm:justify-between sm:gap-6">
           <div className="flex items-start gap-3.5">

@@ -26,6 +26,20 @@ export interface CaseItem {
   afterImage: string;
 }
 
+export interface VideoReelItem {
+  id: string;
+  title: string;
+  caption: string;
+  videoSrc: string;
+  posterSrc: string;
+}
+
+export interface ProcessPhotoItem {
+  image: string;
+  title: string;
+  caption: string;
+}
+
 export interface FaqItem {
   question: string;
   answer: string;
@@ -103,6 +117,7 @@ export interface Dictionary {
     title: string;
     subtitle: string;
     steps: ProcessStep[];
+    gallery: ProcessPhotoItem[];
     convenienceBanner: {
       title: string;
       points: string[];
@@ -116,6 +131,9 @@ export interface Dictionary {
     beforeLabel: string;
     afterLabel: string;
     items: CaseItem[];
+    videosTitle: string;
+    videosSubtitle: string;
+    videos: VideoReelItem[];
   };
   master: {
     eyebrow: string;

@@ -28,4 +28,6 @@ next-env.d.ts
 
 # raw local media folder (optimized assets live in public/)
 Контент/
+Контент 2/
+
 
