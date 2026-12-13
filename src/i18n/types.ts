@@ -15,13 +15,23 @@ export interface ProcessStep {
   description: string;
 }
 
-export interface CasePlaceholder {
+export interface CaseItem {
   id: string;
   tag: string;
   car: string;
   problem: string;
   solution: string;
   result: string;
+  beforeImage: string;
+  afterImage: string;
+}
+
+export interface VideoReelItem {
+  id: string;
+  title: string;
+  caption: string;
+  videoSrc: string;
+  posterSrc: string;
 }
 
 export interface FaqItem {
@@ -110,10 +120,13 @@ export interface Dictionary {
     eyebrow: string;
     title: string;
     subtitle: string;
-    placeholderNotice: string;
+    sliderHint: string;
     beforeLabel: string;
     afterLabel: string;
-    items: CasePlaceholder[];
+    items: CaseItem[];
+    videosTitle: string;
+    videosSubtitle: string;
+    videos: VideoReelItem[];
   };
   master: {
     eyebrow: string;

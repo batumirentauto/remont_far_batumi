@@ -1,4 +1,5 @@
-import { ShieldCheck, Wrench } from "lucide-react";
+import Image from "next/image";
+import { ShieldCheck } from "lucide-react";
 import type { Dictionary } from "@/i18n/types";
 
 interface MasterProfileProps {
@@ -55,18 +56,25 @@ export function MasterProfile({ dict }: MasterProfileProps) {
             </div>
           </div>
 
-          {/* Workshop / Master photo slot */}
-          <div className="lg:col-span-5">
-            <div className="flex aspect-[4/5] flex-col items-center justify-center rounded-3xl border border-dashed border-white/20 bg-gradient-to-b from-[#131826] to-[#0c0f17] p-8 text-center">
-              <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/5 text-amber-400">
-                <Wrench className="h-7 w-7" aria-hidden="true" />
-              </span>
-              <p className="mt-5 text-base font-semibold text-white">
-                {dict.master.photoSlotLabel}
-              </p>
-              <p className="mt-2 max-w-xs text-xs leading-relaxed text-slate-400">
-                {dict.master.photoSlotHint}
-              </p>
+          {/* Real Workshop Showcase Photos */}
+          <div className="space-y-4 lg:col-span-5">
+            <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-white/10 bg-[#111520]">
+              <Image
+                src="/images/workshop/bmw-g30-night.webp"
+                alt="BMW 5-Series G30 — DRL & headlight work in Batumi"
+                fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
+                className="object-cover"
+              />
+            </div>
+            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-white/10 bg-[#111520]">
+              <Image
+                src="/images/workshop/audi-q7-lens.webp"
+                alt="Audi Q7 — restored headlight lens in Batumi workshop"
+                fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
+                className="object-cover"
+              />
             </div>
           </div>
         </div>

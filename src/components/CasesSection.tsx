@@ -1,5 +1,6 @@
-import { ImageIcon } from "lucide-react";
+import { Film } from "lucide-react";
 import type { Dictionary } from "@/i18n/types";
+import { BeforeAfterSlider } from "./BeforeAfterSlider";
 
 interface CasesSectionProps {
   dict: Dictionary;
@@ -28,33 +29,21 @@ export function CasesSection({ dict }: CasesSectionProps) {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-6 lg:grid-cols-3">
+        <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {dict.cases.items.map((item) => (
             <article
               key={item.id}
               className="flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#111520]"
             >
-              {/* Clean Before / After visual slot ready for Vladimir's real photos */}
-              <div className="grid grid-cols-2 border-b border-white/10 bg-[#0c0f17]">
-                <div className="flex aspect-[4/3] flex-col items-center justify-center border-r border-white/10 p-4 text-center">
-                  <span className="rounded-full bg-white/10 px-2.5 py-0.5 text-[11px] font-semibold text-slate-300">
-                    {dict.cases.beforeLabel}
-                  </span>
-                  <ImageIcon
-                    className="mt-3 h-6 w-6 text-slate-600"
-                    aria-hidden="true"
-                  />
-                </div>
-                <div className="flex aspect-[4/3] flex-col items-center justify-center bg-gradient-to-br from-amber-400/[0.06] to-sky-400/[0.06] p-4 text-center">
-                  <span className="rounded-full bg-amber-400/20 px-2.5 py-0.5 text-[11px] font-semibold text-amber-300">
-                    {dict.cases.afterLabel}
-                  </span>
-                  <ImageIcon
-                    className="mt-3 h-6 w-6 text-amber-400/50"
-                    aria-hidden="true"
-                  />
-                </div>
-              </div>
+              <BeforeAfterSlider
+                beforeSrc={item.beforeImage}
+                afterSrc={item.afterImage}
+                beforeAlt={`${item.car} — ${dict.cases.beforeLabel}`}
+                afterAlt={`${item.car} — ${dict.cases.afterLabel}`}
+                beforeLabel={dict.cases.beforeLabel}
+                afterLabel={dict.cases.afterLabel}
+                sliderAriaLabel={`${item.car}: ${dict.cases.sliderHint}`}
+              />
 
               <div className="flex flex-1 flex-col p-6">
                 <span className="w-fit rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-sky-300">
@@ -82,9 +71,47 @@ export function CasesSection({ dict }: CasesSectionProps) {
           ))}
         </div>
 
-        <p className="mt-6 text-center text-xs text-slate-500">
-          {dict.cases.placeholderNotice}
-        </p>
+        {/* Live Workshop Video Reels (lazy-loaded via preload="none") */}
+        <div className="mt-16 border-t border-white/10 pt-14">
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <div className="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-sky-400 uppercase">
+                <Film className="h-4 w-4" aria-hidden="true" />
+                <span>{dict.cases.videosTitle}</span>
+              </div>
+              <p className="mt-2 text-sm text-slate-300">
+                {dict.cases.videosSubtitle}
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-6 grid gap-5 sm:grid-cols-3">
+            {dict.cases.videos.map((vid) => (
+              <div
+                key={vid.id}
+                className="overflow-hidden rounded-2xl border border-white/10 bg-[#111520]"
+              >
+                <div className="relative aspect-[9/14] w-full bg-black">
+                  <video
+                    controls
+                    playsInline
+                    preload="none"
+                    poster={vid.posterSrc}
+                    className="h-full w-full object-cover"
+                  >
+                    <source src={vid.videoSrc} type="video/mp4" />
+                  </video>
+                </div>
+                <div className="p-4">
+                  <h3 className="text-sm font-bold text-white">{vid.title}</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-slate-400">
+                    {vid.caption}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );
