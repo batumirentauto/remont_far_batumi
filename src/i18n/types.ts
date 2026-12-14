@@ -73,6 +73,8 @@ export interface Dictionary {
     ctaPrimary: string;
     ctaSecondary: string;
     whatsappPrefill: string;
+    sliderTitle: string;
+    sliderHint: string;
     stats: {
       value: string;
       label: string;

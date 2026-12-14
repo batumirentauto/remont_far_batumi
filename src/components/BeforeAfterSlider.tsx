@@ -13,6 +13,7 @@ interface BeforeAfterSliderProps {
   afterLabel: string;
   sliderAriaLabel: string;
   initialPosition?: number;
+  priority?: boolean;
 }
 
 export function BeforeAfterSlider({
@@ -24,6 +25,7 @@ export function BeforeAfterSlider({
   afterLabel,
   sliderAriaLabel,
   initialPosition = 50,
+  priority = false,
 }: BeforeAfterSliderProps) {
   const [position, setPosition] = useState(initialPosition);
 
@@ -34,7 +36,12 @@ export function BeforeAfterSlider({
         src={afterSrc}
         alt={afterAlt}
         fill
-        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+        priority={priority}
+        sizes={
+          priority
+            ? "(max-width: 1024px) 100vw, 45vw"
+            : "(max-width: 768px) 100vw, 50vw"
+        }
         className="object-cover"
       />
 
@@ -47,7 +54,12 @@ export function BeforeAfterSlider({
           src={beforeSrc}
           alt={beforeAlt}
           fill
-          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+          priority={priority}
+          sizes={
+            priority
+              ? "(max-width: 1024px) 100vw, 45vw"
+              : "(max-width: 768px) 100vw, 50vw"
+          }
           className="object-cover"
         />
       </div>

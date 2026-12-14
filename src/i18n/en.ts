@@ -41,6 +41,8 @@ export const en: Dictionary = {
     ctaSecondary: "Call Master",
     whatsappPrefill:
       "Hi Vladimir! I need a headlight repair estimate. Sending photos and my car model:",
+    sliderTitle: "Bi-LED Projector Upgrade at Night",
+    sliderHint: "Drag slider ↔",
     stats: [
       { value: "from 350 ₾", label: "resealing / defogging" },
       { value: "1 day", label: "when parts are ready" },
@@ -263,16 +265,6 @@ export const en: Dictionary = {
     beforeLabel: "Before",
     afterLabel: "After",
     items: [
-      {
-        id: "case-biled",
-        tag: "Bi-LED Retrofit",
-        car: "Night Road Output (Bi-LED Effect Example)",
-        problem: "Dim yellow factory lighting with poor visibility on wet night roads.",
-        solution: "Thermal oven opening, 5500K Bi-LED projector install, and precision aiming.",
-        result: "Razor-sharp cutoff line, confident night driving, and PTI inspection ready.",
-        beforeImage: "/images/cases/biled-road-before.webp",
-        afterImage: "/images/cases/biled-road-after.webp",
-      },
       {
         id: "case-gl-condensation",
         tag: "Condensation Fix",

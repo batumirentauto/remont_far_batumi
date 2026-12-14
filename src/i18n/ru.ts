@@ -42,6 +42,8 @@ export const ru: Dictionary = {
     ctaSecondary: "Позвонить мастеру",
     whatsappPrefill:
       "Здравствуйте, Владимир! Нужна оценка ремонта фар. Присылаю фото и марку авто:",
+    sliderTitle: "Эффект установки Bi-LED линз ночью",
+    sliderHint: "Потяните ползунок ↔",
     stats: [
       { value: "от 350 ₾", label: "перепаковка / запотевание" },
       { value: "1 день", label: "срок при наличии деталей" },
@@ -264,16 +266,6 @@ export const ru: Dictionary = {
     beforeLabel: "До",
     afterLabel: "После",
     items: [
-      {
-        id: "case-biled",
-        tag: "Установка Bi-LED",
-        car: "Свет на ночной дороге (пример эффекта Bi-LED)",
-        problem: "Тусклый жёлтый штатный свет, плохая видимость мокрого асфальта и обочины ночью.",
-        solution: "Распаковка в печке, установка Bi-LED линз 5500K и точная регулировка СТГ.",
-        result: "Плотная ровная светотеневая граница, уверенная ночная видимость и прохождение техосмотра.",
-        beforeImage: "/images/cases/biled-road-before.webp",
-        afterImage: "/images/cases/biled-road-after.webp",
-      },
       {
         id: "case-gl-condensation",
         tag: "Устранение запотевания",

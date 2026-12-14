@@ -41,6 +41,8 @@ export const ka: Dictionary = {
     ctaSecondary: "დარეკვა ოსტატთან",
     whatsappPrefill:
       "გამარჯობა ვლადიმირ! მინდა ფარის შეკეთების შეფასება. გიგზავნით ფოტოს და მანქანის მოდელს:",
+    sliderTitle: "Bi-LED ლინზების ეფექტი ღამის გზაზე",
+    sliderHint: "გაასრიალეთ ↔",
     stats: [
       { value: "350 ₾-დან", label: "გადაფუთვა / დაორთქვლა" },
       { value: "1 დღე", label: "ნაწილების არსებობისას" },
@@ -263,16 +265,6 @@ export const ka: Dictionary = {
     beforeLabel: "მანამდე",
     afterLabel: "შემდეგ",
     items: [
-      {
-        id: "case-biled",
-        tag: "Bi-LED ლინზები",
-        car: "ღამის განათება გზაზე (Bi-LED ეფექტის მაგალითი)",
-        problem: "სუსტი ყვითელი ქარხნული განათება და ცუდი ხილვადობა სველ ასფალტზე.",
-        solution: "გახსნა თერმოღუმელში, 5500K Bi-LED ლინზების მონტაჟი და ზუსტი რეგულირება.",
-        result: "მკაფიო სინათლის ხაზი, უსაფრთხო ღამის მგზავრობა და ტექინსპექტირება.",
-        beforeImage: "/images/cases/biled-road-before.webp",
-        afterImage: "/images/cases/biled-road-after.webp",
-      },
       {
         id: "case-gl-condensation",
         tag: "დაორთქვლის მოშორება",
