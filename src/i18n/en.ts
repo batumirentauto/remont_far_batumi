@@ -10,6 +10,8 @@ export const en: Dictionary = {
       "headlight repair Batumi",
       "headlight condensation fix Batumi",
       "Bi-LED lens installation Batumi",
+      "DRL repair Batumi",
+      "daytime running lights restoration Batumi",
       "headlight glass replacement Georgia",
       "headlight alignment Batumi inspection",
       "US car headlight rebuild Batumi",
@@ -36,7 +38,7 @@ export const en: Dictionary = {
     title: "Headlight Repair & Bi-LED Upgrades in Batumi —",
     titleAccent: "Safe Night Driving & Dry Headlights in 1 Day",
     subtitle:
-      "We fix condensation, replace lenses, rebuild damaged housings (including US-import cars), and install Bi-LED projectors using a dedicated thermal oven and hot-melt sealant. Cars pass Georgia's technical inspection.",
+      "We fix condensation, restore yellowed or dead daytime running lights (DRL), replace lenses, rebuild damaged housings (including US-import cars), and install Bi-LED projectors using a dedicated thermal oven and hot-melt sealant. Cars pass Georgia's technical inspection.",
     ctaPrimary: "Get Estimate by Photo",
     ctaSecondary: "Call Master",
     whatsappPrefill:
@@ -133,12 +135,26 @@ export const en: Dictionary = {
         ],
       },
       {
+        id: "drl",
+        badge: "Common Request",
+        title: "Daytime Running Lights (DRL) & Angel Eyes Restoration",
+        price: "after inspection",
+        duration: "1 day",
+        description:
+          "Yellowed, dimmed, or dead DRL strips and angel-eye rings? We repair burnt LED modules and scorched light tubes so you don't have to buy a whole new headlight.",
+        highlights: [
+          "Fixes yellowing, dark spots, and dead DRL rings or strips",
+          "Restores even factory-white glow matching both sides",
+          "Fraction of the cost of replacing an OEM headlight",
+        ],
+      },
+      {
         id: "electrics",
-        title: "Wiring, Ballast, Module, DRL & Bulb Repair",
+        title: "Wiring, Ballast, Module & Bulb Repair",
         price: "after inspection",
         duration: "from 1 hour",
         description:
-          "Diagnosis and repair of moisture-damaged wiring, ballast/LED module replacement, bulb changes, and DRL / angel-eye repair or installation.",
+          "Diagnosis and repair of moisture-damaged wiring, ballast/LED driver replacement, and bulb changes after leaks or burnout.",
         highlights: [
           "Restoring corroded connectors and internal wiring",
           "Clean soldering and moisture protection",
@@ -435,6 +451,11 @@ export const en: Dictionary = {
         question: "How much does defogging, lens replacement, or a full rebuild cost?",
         answer:
           "Core labor is around 350 ₾ because the process is the same: thermal oven opening, stripping old sealant, applying fresh hot-melt sealant, leak testing, and aiming. Bringing a removed headlight may reduce the cost; complex electrical repairs are quoted separately.",
+      },
+      {
+        question: "My daytime running lights (DRL) turned yellow or stopped working — do I need a new headlight?",
+        answer:
+          "No. Yellowing, dimming, or dead DRLs and angel eyes are one of our most common repairs — typically caused by burnt LEDs and scorched light-tube ends. We restore the LED module and light guide so both sides glow clean factory white again.",
       },
       {
         question: "Could the price jump unexpectedly after the headlight is opened?",
