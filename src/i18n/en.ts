@@ -111,7 +111,8 @@ export const en: Dictionary = {
         description:
           "Upgrade burnt-out factory projectors or dim reflectors to modern Bi-LED lenses with a razor-sharp cutoff and strong low/high beam output.",
         highlights: [
-          "Less eye strain and higher safety at night",
+          "Confident night & rain visibility without blinding oncoming traffic",
+          "We resolve dashboard warning errors during Bi-LED installation",
           "Proper beam alignment — passes PTI inspection",
           "We help source and order the right lenses for your car",
         ],
@@ -152,7 +153,7 @@ export const en: Dictionary = {
         description:
           "Lens polishing, clear protective film (PPF), internal bezel blackout (antichrome), selective mounting-tab welding, and precision headlight aiming.",
         highlights: [
-          "Protects new or polished lenses from road grit & UV",
+          "PPF locks in polishing results against Batumi UV sun & road grit",
           "Clean custom blackout styling",
           "Plastic welding only where structurally sensible",
         ],
@@ -162,6 +163,7 @@ export const en: Dictionary = {
     honestLead:
       "Vladimir always prioritizes what is genuinely cost-effective and reliable for the car owner:",
     honestPoints: [
+      "If hidden damage is found once the headlight is opened (corroded module, internal crack), we send you photos and agree on the price before doing extra work.",
       "Rear taillights are generally factory-sealed and non-serviceable, so we typically do not take them for disassembly.",
       "We don't patch heavily smashed housings that were already glued multiple times — replacing the housing is safer and lasts.",
       "If a repair would cost too much relative to the part, we'll openly suggest buying an aftermarket headlight instead.",
@@ -203,13 +205,13 @@ export const en: Dictionary = {
         number: "01",
         title: "Inspection & Removal",
         description:
-          "We inspect the housing and electronics. We remove the bumper and headlights on-site, or accept already removed units.",
+          "We inspect the housing and electronics. We carefully remove the bumper and headlights on-site — protecting clips and panel gaps — or accept already removed units.",
       },
       {
         number: "02",
         title: "Thermal Oven Disassembly",
         description:
-          "Controlled heating in a dedicated headlight oven separates the lens cleanly without warping the housing.",
+          "Controlled heating in a dedicated headlight oven separates the lens cleanly without warping the housing. We also service factory \"permasealed\" (polyurethane) headlights.",
       },
       {
         number: "03",
@@ -274,6 +276,16 @@ export const en: Dictionary = {
         result: "Completely dry, crystal-clear headlight with a 1-year seal warranty.",
         beforeImage: "/images/cases/gl-condensation-before.webp",
         afterImage: "/images/cases/gl-condensation-after.webp",
+      },
+      {
+        id: "case-cayenne-condensation",
+        tag: "Condensation Fix",
+        car: "Porsche Cayenne (958)",
+        problem: "Heavy fogging and water droplets across the entire headlight lens threatening control modules.",
+        solution: "Disassembly, complete drying, fresh hot-melt resealing, and air-pressure leak verification.",
+        result: "Crystal-clear dry lens, protected factory electronics, and a 1-year seal warranty.",
+        beforeImage: "/images/cases/cayenne-condensation-before.webp",
+        afterImage: "/images/cases/cayenne-condensation-after.webp",
       },
       {
         id: "case-cls-lens",
@@ -425,9 +437,29 @@ export const en: Dictionary = {
           "Core labor is around 350 ₾ because the process is the same: thermal oven opening, stripping old sealant, applying fresh hot-melt sealant, leak testing, and aiming. Bringing a removed headlight may reduce the cost; complex electrical repairs are quoted separately.",
       },
       {
+        question: "Could the price jump unexpectedly after the headlight is opened?",
+        answer:
+          "No. We agree on the estimate and scope upfront via photos or inspection. If hidden damage shows up inside after opening (such as a corroded module or an internal housing crack), Vladimir sends you photos first and gets your approval before any extra work.",
+      },
+      {
+        question: "Will dashboard warning errors appear after Bi-LED installation?",
+        answer:
+          "No. We resolve dashboard warning errors as part of the Bi-LED retrofit and test all lighting modes before handing the car back so everything works properly.",
+      },
+      {
+        question: "Do you work with \"permasealed\" (non-separable polyurethane) headlights?",
+        answer:
+          "Yes. We service permasealed front headlights (common on BMW, Mercedes, VAG, and newer US-import models). We open them cleanly without hacking up the housing and reseal them with a full leak test.",
+      },
+      {
         question: "Will my car pass Georgia's PTI technical inspection after Bi-LED installation?",
         answer:
-          "Yes. We align the beam pattern with a clean cutoff so cars pass technical inspection without issues.",
+          "Yes. We align the beam pattern with a crisp cutoff — giving clear visibility at night and in heavy Batumi rain without blinding oncoming drivers, so cars pass technical inspection without issues.",
+      },
+      {
+        question: "Won't headlights turn yellow again a few months after polishing?",
+        answer:
+          "Polishing removes the oxidized layer, so protecting the bare polycarbonate from Batumi's strong UV sun is essential. We recommend applying clear polyurethane PPF film right after polishing to keep lenses crystal-clear long-term. If a lens has deep internal crazing, we'll tell you honestly that replacement is the better option.",
       },
       {
         question: "How long does repair take and do I have to leave my car overnight?",

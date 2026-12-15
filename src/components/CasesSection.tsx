@@ -29,7 +29,7 @@ export function CasesSection({ dict }: CasesSectionProps) {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
+        <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {dict.cases.items.map((item) => (
             <article
               key={item.id}
