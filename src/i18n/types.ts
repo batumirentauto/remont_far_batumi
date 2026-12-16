@@ -136,6 +136,8 @@ export interface Dictionary {
     videosTitle: string;
     videosSubtitle: string;
     videos: VideoReelItem[];
+    ctaTitle: string;
+    ctaSubtitle: string;
   };
   master: {
     eyebrow: string;

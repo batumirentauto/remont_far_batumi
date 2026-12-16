@@ -1,5 +1,7 @@
-import { Film } from "lucide-react";
+import { Film, MessageCircle, Send } from "lucide-react";
+import { SITE_CONFIG } from "@/config/site";
 import type { Dictionary } from "@/i18n/types";
+import { buildWhatsappUrl } from "@/lib/links";
 import { BeforeAfterSlider } from "./BeforeAfterSlider";
 
 interface CasesSectionProps {
@@ -7,6 +9,8 @@ interface CasesSectionProps {
 }
 
 export function CasesSection({ dict }: CasesSectionProps) {
+  const whatsappUrl = buildWhatsappUrl(dict.hero.whatsappPrefill);
+
   return (
     <section
       id="cases"
@@ -109,6 +113,40 @@ export function CasesSection({ dict }: CasesSectionProps) {
                 </div>
               </div>
             ))}
+          </div>
+
+          {/* Action CTA right after peak Desire (cases + videos) */}
+          <div className="mt-12 flex flex-col gap-6 rounded-3xl border border-amber-400/25 bg-gradient-to-r from-[#161b29] via-[#111520] to-[#0f1420] p-6 sm:p-8 lg:flex-row lg:items-center lg:justify-between">
+            <div className="max-w-2xl">
+              <h3 className="text-xl font-bold tracking-tight text-white sm:text-2xl">
+                {dict.cases.ctaTitle}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-300 sm:text-base">
+                {dict.cases.ctaSubtitle}
+              </p>
+            </div>
+
+            <div className="flex shrink-0 flex-col gap-3 sm:flex-row">
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-2xl bg-amber-400 px-5 py-3.5 text-sm font-bold text-slate-950 shadow-lg shadow-amber-500/20 transition-colors hover:bg-amber-300"
+              >
+                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                <span>{dict.photoEstimate.btnWhatsapp}</span>
+              </a>
+
+              <a
+                href={SITE_CONFIG.contacts.telegramHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-2xl border border-sky-400/30 bg-sky-400/10 px-5 py-3.5 text-sm font-semibold text-sky-200 transition-colors hover:bg-sky-400/20"
+              >
+                <Send className="h-4 w-4" aria-hidden="true" />
+                <span>{dict.photoEstimate.btnTelegram}</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>

@@ -40,9 +40,9 @@ export default async function HomePage({
         <Process dict={dict} />
         <CasesSection dict={dict} />
         <MasterProfile dict={dict} />
-        <B2BSection dict={dict} />
         <ReviewsSection dict={dict} />
         <FaqSection dict={dict} />
+        <B2BSection dict={dict} />
         <ContactsSection lang={lang} dict={dict} />
       </main>
       <Footer lang={lang} dict={dict} />

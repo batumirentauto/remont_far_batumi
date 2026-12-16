@@ -400,6 +400,9 @@ export const ru: Dictionary = {
         posterSrc: "/images/cases/cayenne-after.webp",
       },
     ],
+    ctaTitle: "Хотите такой же результат на своём авто?",
+    ctaSubtitle:
+      "Пришлите 2 фото фары в мессенджер — мастер оценит состояние, назовёт честную цену и ближайший свободный день.",
   },
   master: {
     eyebrow: "Личная ответственность",

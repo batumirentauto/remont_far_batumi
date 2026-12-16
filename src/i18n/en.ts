@@ -399,6 +399,9 @@ export const en: Dictionary = {
         posterSrc: "/images/cases/cayenne-after.webp",
       },
     ],
+    ctaTitle: "Want the Same Result on Your Car?",
+    ctaSubtitle:
+      "Send 2 photos of your headlight — Vladimir will assess the condition, give an honest quote, and share the earliest available day.",
   },
   master: {
     eyebrow: "Personal Craftsmanship",

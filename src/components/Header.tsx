@@ -28,8 +28,8 @@ export function Header({ lang, dict }: HeaderProps) {
     { href: "#process", label: dict.nav.process },
     { href: "#cases", label: dict.nav.cases },
     { href: "#master", label: dict.nav.master },
-    { href: "#b2b", label: dict.nav.b2b },
     { href: "#faq", label: dict.nav.faq },
+    { href: "#b2b", label: dict.nav.b2b },
     { href: "#contacts", label: dict.nav.contacts },
   ];
 

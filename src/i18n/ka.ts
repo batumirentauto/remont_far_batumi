@@ -398,6 +398,9 @@ export const ka: Dictionary = {
         posterSrc: "/images/cases/cayenne-after.webp",
       },
     ],
+    ctaTitle: "გსურთ იგივე შედეგი თქვენს ავტომობილზე?",
+    ctaSubtitle:
+      "გამოაგზავნეთ ფარის 2 ფოტო — ოსტატი შეაფასებს მდგომარეობას, გეტყვით ზუსტ ფასს და უახლოეს თავისუფალ დღეს.",
   },
   master: {
     eyebrow: "პირადი პასუხისმგებლობა",
