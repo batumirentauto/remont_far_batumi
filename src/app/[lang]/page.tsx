@@ -10,7 +10,6 @@ import { Process } from "@/components/Process";
 import { CasesSection } from "@/components/CasesSection";
 import { MasterProfile } from "@/components/MasterProfile";
 import { B2BSection } from "@/components/B2BSection";
-import { ReviewsSection } from "@/components/ReviewsSection";
 import { FaqSection } from "@/components/FaqSection";
 import { ContactsSection } from "@/components/ContactsSection";
 import { Footer } from "@/components/Footer";
@@ -40,7 +39,6 @@ export default async function HomePage({
         <Process dict={dict} />
         <CasesSection dict={dict} />
         <MasterProfile dict={dict} />
-        <ReviewsSection dict={dict} />
         <FaqSection dict={dict} />
         <B2BSection dict={dict} />
         <ContactsSection lang={lang} dict={dict} />
