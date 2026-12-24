@@ -186,12 +186,31 @@ export const en: Dictionary = {
     ],
     priceNote:
       "* 1-day turnaround applies when parts are on hand. Bringing an already removed headlight may qualify for a discount; complex electrical work is quoted individually.",
-    bmwShowcase: {
-      badge: "Batumi Workshop",
-      title: "BMW 5-Series (G30)",
-      subtitle: "Crisp optics, DRL work, and clean factory-grade resealing.",
-      cta: "View all before/after cases",
-    },
+  },
+  styling: {
+    eyebrow: "Headlight Styling & Custom Look",
+    title: "Yellow CSL DRLs, Blackout (Antichrome) & Fresh Aesthetics",
+    subtitle:
+      "Drivers visit us not only to fix leaks or dim beams, but also to upgrade the look of modern headlights cleanly while preserving all factory functions.",
+    points: [
+      {
+        title: "Yellow CSL DRL Modules (BMW M-Style)",
+        text: "Signature motorsport-yellow daytime running lights that immediately sharpen your car's front look.",
+      },
+      {
+        title: "Internal Bezel Blackout (Antichrome)",
+        text: "Clean matte or gloss black inner housings for a modern aggressive finish with zero loss in beam output.",
+      },
+      {
+        title: "Polyurethane PPF Lens Protection",
+        text: "Locks in clarity and protects fresh or custom headlights from UV yellowing and road grit.",
+      },
+    ],
+    cta: "Discuss Headlight Styling on WhatsApp",
+    whatsappPrefill:
+      "Hi Vladimir! I'm interested in headlight styling (yellow CSL DRLs / blackout / PPF). My car model:",
+    photoBadge: "BMW 5-Series G30 · Batumi",
+    photoCaption: "Yellow CSL DRLs & clean optics",
   },
   photoEstimate: {
     eyebrow: "Fast Quote",

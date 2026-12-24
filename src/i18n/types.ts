@@ -101,12 +101,19 @@ export interface Dictionary {
     honestLead: string;
     honestPoints: string[];
     priceNote: string;
-    bmwShowcase: {
-      badge: string;
+  };
+  styling: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    points: {
       title: string;
-      subtitle: string;
-      cta: string;
-    };
+      text: string;
+    }[];
+    cta: string;
+    whatsappPrefill: string;
+    photoBadge: string;
+    photoCaption: string;
   };
   photoEstimate: {
     eyebrow: string;

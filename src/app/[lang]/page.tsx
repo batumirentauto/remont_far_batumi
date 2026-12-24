@@ -5,6 +5,7 @@ import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { WhyNow } from "@/components/WhyNow";
 import { Services } from "@/components/Services";
+import { StylingSection } from "@/components/StylingSection";
 import { PhotoEstimate } from "@/components/PhotoEstimate";
 import { Process } from "@/components/Process";
 import { CasesSection } from "@/components/CasesSection";
@@ -35,6 +36,7 @@ export default async function HomePage({
         <Hero lang={lang} dict={dict} />
         <WhyNow dict={dict} />
         <Services dict={dict} />
+        <StylingSection dict={dict} />
         <PhotoEstimate dict={dict} />
         <Process dict={dict} />
         <CasesSection dict={dict} />
