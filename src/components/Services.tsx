@@ -1,5 +1,4 @@
-import Image from "next/image";
-import { Check, Clock, ShieldAlert, ArrowDownRight } from "lucide-react";
+import { Check, Clock, ShieldAlert } from "lucide-react";
 import type { Dictionary } from "@/i18n/types";
 
 interface ServicesProps {
@@ -89,39 +88,6 @@ export function Services({ dict }: ServicesProps) {
               </div>
             </article>
           ))}
-
-          {/* 6th visual showcase card: BMW G30 night work — completes the 3x2 grid */}
-          <article className="group relative flex min-h-[340px] flex-col justify-end overflow-hidden rounded-2xl border border-amber-400/30 bg-[#111520]">
-            <Image
-              src="/images/workshop/bmw-g30-night.webp"
-              alt={dict.services.bmwShowcase.title}
-              fill
-              sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-              className="object-cover transition-transform duration-500 group-hover:scale-105"
-            />
-            <div
-              aria-hidden="true"
-              className="absolute inset-0 bg-gradient-to-t from-[#080a0f] via-[#080a0f]/55 to-transparent"
-            />
-            <div className="relative p-6">
-              <span className="inline-block rounded-full border border-amber-400/40 bg-amber-400/15 px-3 py-1 text-xs font-semibold text-amber-300 backdrop-blur-sm">
-                {dict.services.bmwShowcase.badge}
-              </span>
-              <h3 className="mt-3 text-xl font-bold text-white">
-                {dict.services.bmwShowcase.title}
-              </h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-slate-200">
-                {dict.services.bmwShowcase.subtitle}
-              </p>
-              <a
-                href="#cases"
-                className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-amber-300 transition-colors hover:text-amber-200"
-              >
-                <span>{dict.services.bmwShowcase.cta}</span>
-                <ArrowDownRight className="h-4 w-4" aria-hidden="true" />
-              </a>
-            </div>
-          </article>
         </div>
 
         <p className="mt-5 text-xs leading-relaxed text-slate-400">
