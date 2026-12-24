@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
       {
         source: "/",
         destination: "/ru",
-        permanent: false,
+        permanent: true,
       },
     ];
   },

@@ -14,12 +14,15 @@ npm run dev
 ## Где обновить реальные контакты и домен
 
 Либо задайте переменные окружения в Railway (см. `.env.example`), либо отредактируйте `src/config/site.ts`:
-- `NEXT_PUBLIC_SITE_URL` — итоговый домен (например, `https://farybatumi.ge`)
+- `NEXT_PUBLIC_SITE_URL` — итоговый домен (например, `https://prolightbatumi.ge`)
 - `NEXT_PUBLIC_PHONE_DISPLAY` / `NEXT_PUBLIC_PHONE_HREF` — телефон Владимира
 - `NEXT_PUBLIC_WHATSAPP_URL` — ссылка WhatsApp (`https://wa.me/995...`)
 - `NEXT_PUBLIC_TELEGRAM_URL` — ссылка Telegram
 - `NEXT_PUBLIC_INSTAGRAM_URL` — ссылка Instagram
 - `NEXT_PUBLIC_GOOGLE_MAPS_URL` — ссылка на точку мастерской в Google Maps
+- `NEXT_PUBLIC_GA_MEASUREMENT_ID` — ID счётчика Google Analytics 4 (`G-...`, опционально; автоматически отслеживает клики по WhatsApp, Telegram, телефону и карте)
+- `NEXT_PUBLIC_GSC_VERIFICATION` — код подтверждения Google Search Console (опционально)
+- `NEXT_PUBLIC_YANDEX_VERIFICATION` — код подтверждения Яндекс Вебмастер (опционально)
 
 ## Куда добавлять реальные фото и отзывы
 

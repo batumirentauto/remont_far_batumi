@@ -3,6 +3,7 @@ import { Inter, Noto_Sans_Georgian } from "next/font/google";
 import { notFound } from "next/navigation";
 import { LOCALES, SITE_CONFIG, type Locale } from "@/config/site";
 import { getDictionary, isValidLocale } from "@/i18n";
+import { Analytics } from "@/components/Analytics";
 import "../globals.css";
 
 const inter = Inter({
@@ -32,12 +33,21 @@ export async function generateMetadata({
   const dict = getDictionary(lang);
   const baseUrl = SITE_CONFIG.siteUrl.replace(/\/$/, "");
   const pageUrl = `${baseUrl}/${lang}`;
+  const ogImageUrl = `${baseUrl}${SITE_CONFIG.seo.ogImagePath}`;
 
   const ogLocaleMap: Record<Locale, string> = {
     ru: "ru_RU",
     ka: "ka_GE",
     en: "en_US",
   };
+
+  const verification: Metadata["verification"] = {};
+  if (SITE_CONFIG.seo.googleVerification) {
+    verification.google = SITE_CONFIG.seo.googleVerification;
+  }
+  if (SITE_CONFIG.seo.yandexVerification) {
+    verification.yandex = SITE_CONFIG.seo.yandexVerification;
+  }
 
   return {
     metadataBase: new URL(baseUrl),
@@ -60,16 +70,26 @@ export async function generateMetadata({
       title: dict.meta.ogTitle,
       description: dict.meta.ogDescription,
       locale: ogLocaleMap[lang],
+      images: [
+        {
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          alt: dict.meta.ogTitle,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: dict.meta.ogTitle,
       description: dict.meta.ogDescription,
+      images: [ogImageUrl],
     },
     robots: {
       index: true,
       follow: true,
     },
+    ...(Object.keys(verification).length > 0 ? { verification } : {}),
   };
 }
 
@@ -92,6 +112,7 @@ export default async function LocaleLayout({
     >
       <body className="min-h-dvh bg-[#080a0f] text-slate-100 antialiased selection:bg-amber-400/30 selection:text-amber-100">
         {children}
+        <Analytics />
       </body>
     </html>
   );

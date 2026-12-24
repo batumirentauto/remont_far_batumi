@@ -16,9 +16,22 @@ export function StructuredData({ lang, dict }: StructuredDataProps) {
     "@id": `${baseUrl}/#workshop`,
     name: SITE_CONFIG.brandName[lang],
     url: pageUrl,
+    image: [
+      `${baseUrl}${SITE_CONFIG.seo.ogImagePath}`,
+      `${baseUrl}/images/workshop/master-vladimir.webp`,
+      `${baseUrl}/images/workshop/biled-yard-cutoff.webp`,
+      `${baseUrl}/images/workshop/mercedes-rebuilt-pair.webp`,
+    ],
     description: dict.meta.description,
     telephone: SITE_CONFIG.contacts.phoneDisplay,
     priceRange: "350 GEL+",
+    currenciesAccepted: "GEL",
+    paymentAccepted: "Cash, Bank Transfer",
+    sameAs: [
+      SITE_CONFIG.contacts.instagramHref,
+      SITE_CONFIG.contacts.telegramHref,
+      SITE_CONFIG.contacts.googleMapsHref,
+    ],
     address: {
       "@type": "PostalAddress",
       streetAddress: SITE_CONFIG.address.streetAddress,
@@ -33,10 +46,28 @@ export function StructuredData({ lang, dict }: StructuredDataProps) {
       longitude: SITE_CONFIG.address.coordinates.lng,
     },
     openingHours: SITE_CONFIG.hours.schemaOpeningHours,
-    areaServed: {
-      "@type": "City",
-      name: "Batumi",
-    },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+        ],
+        opens: "10:00",
+        closes: "18:00",
+      },
+    ],
+    areaServed: [
+      { "@type": "City", name: "Batumi" },
+      { "@type": "City", name: "Kobuleti" },
+      { "@type": "City", name: "Khelvachauri" },
+      { "@type": "City", name: "Poti" },
+      { "@type": "AdministrativeArea", name: "Adjara" },
+    ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: dict.services.title,
@@ -48,6 +79,18 @@ export function StructuredData({ lang, dict }: StructuredDataProps) {
           description: item.description,
         },
       })),
+    },
+  };
+
+  const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${baseUrl}/#website`,
+    url: baseUrl,
+    name: SITE_CONFIG.brandName[lang],
+    inLanguage: ["ru", "ka", "en"],
+    publisher: {
+      "@id": `${baseUrl}/#workshop`,
     },
   };
 
@@ -69,6 +112,10 @@ export function StructuredData({ lang, dict }: StructuredDataProps) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(autoRepairSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
       />
       <script
         type="application/ld+json"

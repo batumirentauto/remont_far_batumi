@@ -8,7 +8,7 @@ export const DEFAULT_LOCALE: Locale = "ru";
  * Replace placeholder contact links & domain via env vars or directly here before launch.
  */
 export const SITE_CONFIG = {
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://farybatumi.ge",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://prolightbatumi.ge",
   brandName: {
     ru: "Автосвет Батуми — Мастер Владимир",
     ka: "ავტოგანათება ბათუმი — ოსტატი ვლადიმირი",
@@ -26,8 +26,8 @@ export const SITE_CONFIG = {
   address: {
     ru: "Батуми, ул. Михаила Джавахишвили, 39 (6400)",
     ka: "ბათუმი, მ. ჯავახიშვილის ქუჩა 39 (6400)",
-    en: "39 Michael Javahishvili St, 6400 Batumi, Georgia",
-    streetAddress: "39 Michael Javahishvili St",
+    en: "39 Mikheil Javakhishvili St, 6400 Batumi, Georgia",
+    streetAddress: "39 Mikheil Javakhishvili St",
     postalCode: "6400",
     plusCode: "8HH3JJ3C+Q3",
     city: "Batumi",
@@ -59,5 +59,11 @@ export const SITE_CONFIG = {
       "https://www.google.com/maps/search/?api=1&query=41.6044034,41.6202205",
     googleMapsEmbedUrl:
       "https://maps.google.com/maps?q=41.6044034,41.6202205&z=17&output=embed",
+  },
+  seo: {
+    ogImagePath: "/images/og-cover.jpg",
+    gaMeasurementId: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "",
+    googleVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "",
+    yandexVerification: process.env.NEXT_PUBLIC_YANDEX_VERIFICATION || "",
   },
 } as const;
