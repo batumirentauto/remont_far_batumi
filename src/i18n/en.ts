@@ -66,21 +66,21 @@ export const en: Dictionary = {
     cards: [
       {
         tag: "Electronics Risk",
-        title: "Moisture Destroys Control Modules & Wiring in Weeks",
-        body: "Condensation pools at the bottom right onto LED drivers, ballasts, and connectors, causing corrosion and failure. A modern OEM headlight can cost hundreds or thousands of dollars — sealing a leak early from 350 ₾ saves a fortune.",
-        footnote: "Every resealed headlight is pressure-tested with air and soapy water.",
+        title: "Why Even Undamaged Cars Fog Up — and What Moisture Destroys",
+        body: "Factory sealant dries out over time, or a misaligned bulb cap leaves a tiny moisture gap. Condensation drips straight onto LED drivers, ballasts, and connectors, causing rapid corrosion.",
+        footnote: "Sealing a leak early from 350 ₾ saves hundreds or thousands compared to replacing a modern headlight.",
       },
       {
-        tag: "Night Safety",
-        title: "Sharp, Bright Light Means Less Fatigue & Faster Reaction",
-        body: "Bi-LED projector upgrades and proper aiming deliver a crisp cutoff line: you spot pedestrians, road edges, and potholes earlier without blinding oncoming traffic.",
-        footnote: "Headlights are aligned to pass Georgia's mandatory PTI technical inspection.",
+        tag: "Cheap Repair Pitfalls",
+        title: "Why Pieced-Together Housings & Wrong Sealants Always Fail",
+        body: "We regularly redo headlights patched with non-automotive sealant or glued together from broken pieces. A car faces constant road vibration and shaking — patched housings split apart and fog up again.",
+        footnote: "For heavily cracked housings, we honestly recommend replacing the housing with top-grade aftermarket parts.",
       },
       {
-        tag: "US-Import Cars",
-        title: "Rebuilding Auction-Damaged Headlights Instead of Overpaying",
-        body: "Many cars arrive in Batumi from US auctions with cracked lenses or broken housings while the internal optics are intact. We order a new housing and lens (~1 week delivery) and transfer all internals cleanly.",
-        footnote: "If repair isn't cost-effective, we'll honestly recommend an aftermarket unit instead.",
+        tag: "Complex LED Optics",
+        title: "Matrix LED, Laser & Adaptive Headlights Without Losing Features",
+        body: "We service advanced lighting on modern BMW, Mercedes, Porsche, and Audi models — including Matrix LED and Laser headlights, plus full US-import housing rebuilds.",
+        footnote: "Preserves cornering lights (AFS), auto-leveling, and all factory adaptive functions.",
       },
     ],
   },
@@ -195,7 +195,7 @@ export const en: Dictionary = {
     points: [
       {
         title: "Yellow CSL DRL Modules (BMW M-Style)",
-        text: "Signature motorsport-yellow daytime running lights that immediately sharpen your car's front look.",
+        text: "Signature motorsport-yellow daytime running lights that sharpen your car's front look. Fully reversible back to stock white anytime, and cars pass PTI technical inspection without issues.",
       },
       {
         title: "Internal Bezel Blackout (Antichrome)",
@@ -274,9 +274,9 @@ export const en: Dictionary = {
       },
       {
         number: "06",
-        title: "Reinstallation & Aiming",
+        title: "Reinstallation, Aiming & Live Yard Demo",
         description:
-          "Headlights are reinstalled and precisely aimed for comfortable night driving and PTI inspection compliance.",
+          "Headlights are reinstalled, aimed precisely, and demonstrated live in our workshop yard before handover and payment.",
       },
     ],
     gallery: [
@@ -292,10 +292,10 @@ export const en: Dictionary = {
       },
     ],
     convenienceBanner: {
-      title: "Flexible Logistics — No Need to Leave Your Car Overnight",
+      title: "Clear Terms: No Upfront Labor Deposit & Card Terminal Available",
       points: [
-        "1-day turnaround once parts are ready.",
-        "Leave the car for the day, drive without the headlight, or drop off a removed unit.",
+        "No prepayment for labor (deposit is only for ordered parts). Pay by card via POS terminal, bank transfer, or cash.",
+        "1-day turnaround when parts are on hand; booking a few days ahead is recommended.",
       ],
     },
   },
@@ -433,8 +433,8 @@ export const en: Dictionary = {
     title: "Master Vladimir — 6 Years Dedicated to Automotive Lighting",
     lead: "Over 3,000 vehicles restored. I personally inspect, disassemble, leak-test, and hand over every headlight.",
     bio: [
-      "Over 6 years of specialized headlight work, I've seen countless cases where minor condensation ruined an expensive control module in weeks, or a botched silicone patch made a headlight unsalvageable.",
-      "At 39 Javakhishvili St, every job follows a strict process: dedicated thermal oven, proper hot-melt sealant, air-and-soap leak testing, and straight advice from the very first conversation.",
+      "Over 6 years of specialized headlight work, I've handled everything from complex Matrix LED and Laser headlights on BMW, Mercedes, Porsche, and Audi to fixing pieced-together housings from bad repairs that couldn't survive road vibrations.",
+      "I stay in touch throughout the entire repair, discuss every detail and option with you, source only the highest-grade aftermarket lenses and housings available, and show you the finished beam live in the yard before payment.",
     ],
     photoSlotLabel: "Photo of Master Vladimir, thermal oven & workshop",
     photoSlotHint: "Real workshop photo from 39 Javakhishvili St will be placed here",
@@ -529,6 +529,16 @@ export const en: Dictionary = {
         question: "What warranty do you provide?",
         answer:
           "1-year warranty on seal tightness for intact housings — if fogging returns, it's fixed free of charge. Heavily broken or previously patched housings are excluded, and we always let you know upfront.",
+      },
+      {
+        question: "Do you work with Matrix LED, Laser, and adaptive headlights?",
+        answer:
+          "Yes. Vladimir services complex modern optics on BMW, Mercedes, Porsche, and Audi — including Matrix LED and Laser headlights — while preserving cornering lights (AFS), auto-leveling, and adaptive functions.",
+      },
+      {
+        question: "How does payment work, is a deposit required, and how early should I book?",
+        answer:
+          "No deposit is required for labor — you pay after seeing the finished result. A deposit is only needed when ordering parts. We accept cash, bank transfer, and card payments via POS terminal. Booking a few days in advance is best.",
       },
       {
         question: "Do you repair rear taillights?",
