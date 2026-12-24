@@ -62,7 +62,9 @@ export const SITE_CONFIG = {
   },
   seo: {
     ogImagePath: "/images/og-cover.jpg",
-    gaMeasurementId: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "",
+    gaMeasurementId:
+      process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-DYJTDDVNRF",
+    yandexMetricaId: process.env.NEXT_PUBLIC_YANDEX_METRICA_ID || "115545984",
     googleVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "",
     yandexVerification: process.env.NEXT_PUBLIC_YANDEX_VERIFICATION || "",
   },

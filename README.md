@@ -20,7 +20,8 @@ npm run dev
 - `NEXT_PUBLIC_TELEGRAM_URL` — ссылка Telegram
 - `NEXT_PUBLIC_INSTAGRAM_URL` — ссылка Instagram
 - `NEXT_PUBLIC_GOOGLE_MAPS_URL` — ссылка на точку мастерской в Google Maps
-- `NEXT_PUBLIC_GA_MEASUREMENT_ID` — ID счётчика Google Analytics 4 (`G-...`, опционально; автоматически отслеживает клики по WhatsApp, Telegram, телефону и карте)
+- `NEXT_PUBLIC_GA_MEASUREMENT_ID` — ID счётчика Google Analytics 4 (`G-...`, по умолчанию уже подключён; автоматически отслеживает клики по WhatsApp, Telegram, телефону, Instagram и карте)
+- `NEXT_PUBLIC_YANDEX_METRICA_ID` — номер счётчика Яндекс.Метрики (по умолчанию уже подключён; Вебвизор, карта кликов и цели `contact_click`, `click_whatsapp`, `click_telegram`, `click_phone`, `click_instagram`, `click_google_maps`)
 - `NEXT_PUBLIC_GSC_VERIFICATION` — код подтверждения Google Search Console (опционально)
 - `NEXT_PUBLIC_YANDEX_VERIFICATION` — код подтверждения Яндекс Вебмастер (опционально)
 
