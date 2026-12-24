@@ -37,10 +37,10 @@ export default async function HomePage({
         <WhyNow dict={dict} />
         <Services dict={dict} />
         <StylingSection dict={dict} />
-        <PhotoEstimate dict={dict} />
         <Process dict={dict} />
         <CasesSection dict={dict} />
         <MasterProfile dict={dict} />
+        <PhotoEstimate dict={dict} />
         <FaqSection dict={dict} />
         <B2BSection dict={dict} />
         <ContactsSection lang={lang} dict={dict} />
