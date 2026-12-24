@@ -26,7 +26,7 @@ export const en: Dictionary = {
     process: "Process",
     cases: "Before / After",
     master: "About",
-    b2b: "For Shops & Dealers",
+    b2b: "For Shops & Importers",
     faq: "FAQ",
     contacts: "Contact",
     ctaPhoto: "Photo Estimate",
@@ -428,7 +428,7 @@ export const en: Dictionary = {
   },
   b2b: {
     eyebrow: "B2B Partnership",
-    title: "Working with Car Pickers, Dealers & Auto Shops in Batumi",
+    title: "Working with Auto Importers, Car Specialists & Auto Shops in Batumi",
     subtitle:
       "Reliable headlight restoration for US-import cars before sale or customer handover — clean work that won't fog up after the first rain.",
     points: [
