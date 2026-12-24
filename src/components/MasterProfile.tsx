@@ -14,7 +14,7 @@ export function MasterProfile({ dict }: MasterProfileProps) {
       className="border-b border-white/10 py-16 sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-7">
             <p className="text-xs font-bold tracking-widest text-amber-400 uppercase">
               {dict.master.eyebrow}
@@ -56,24 +56,15 @@ export function MasterProfile({ dict }: MasterProfileProps) {
             </div>
           </div>
 
-          {/* Real Workshop Showcase Photos */}
-          <div className="space-y-4 lg:col-span-5">
-            <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-white/10 bg-[#111520]">
+          {/* Master Vladimir at work */}
+          <div className="lg:col-span-5">
+            <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-white/10 bg-[#111520] shadow-2xl shadow-black/50">
               <Image
-                src="/images/workshop/bmw-g30-night.webp"
-                alt="BMW 5-Series G30 — DRL & headlight work in Batumi"
+                src="/images/workshop/master-vladimir.webp"
+                alt={dict.master.title}
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
-                className="object-cover"
-              />
-            </div>
-            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-white/10 bg-[#111520]">
-              <Image
-                src="/images/workshop/audi-q7-lens.webp"
-                alt="Audi Q7 — restored headlight lens in Batumi workshop"
-                fill
-                sizes="(max-width: 1024px) 100vw, 40vw"
-                className="object-cover"
+                className="object-cover object-top"
               />
             </div>
           </div>

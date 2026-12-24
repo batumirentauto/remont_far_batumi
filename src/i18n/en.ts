@@ -186,6 +186,12 @@ export const en: Dictionary = {
     ],
     priceNote:
       "* 1-day turnaround applies when parts are on hand. Bringing an already removed headlight may qualify for a discount; complex electrical work is quoted individually.",
+    bmwShowcase: {
+      badge: "Batumi Workshop",
+      title: "BMW 5-Series (G30)",
+      subtitle: "Crisp optics, DRL work, and clean factory-grade resealing.",
+      cta: "View all before/after cases",
+    },
   },
   photoEstimate: {
     eyebrow: "Fast Quote",
