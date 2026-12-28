@@ -1,11 +1,15 @@
-import { Check, Clock, ShieldAlert } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Check, Clock, ShieldAlert } from "lucide-react";
+import type { Locale } from "@/config/site";
 import type { Dictionary } from "@/i18n/types";
+import { SERVICE_DETAILS_LABEL, isValidServiceSlug } from "@/i18n/services";
 
 interface ServicesProps {
+  lang: Locale;
   dict: Dictionary;
 }
 
-export function Services({ dict }: ServicesProps) {
+export function Services({ lang, dict }: ServicesProps) {
   return (
     <section
       id="services"
@@ -86,6 +90,18 @@ export function Services({ dict }: ServicesProps) {
                   ))}
                 </ul>
               </div>
+
+              {isValidServiceSlug(service.id) && (
+                <div className="mt-6 border-t border-white/10 pt-4">
+                  <Link
+                    href={`/${lang}/services/${service.id}`}
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-amber-300 transition-colors hover:text-amber-200"
+                  >
+                    <span>{SERVICE_DETAILS_LABEL[lang]}</span>
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                </div>
+              )}
             </article>
           ))}
         </div>

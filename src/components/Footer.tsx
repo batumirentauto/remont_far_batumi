@@ -5,6 +5,7 @@ import type { Dictionary } from "@/i18n/types";
 interface FooterProps {
   lang: Locale;
   dict: Dictionary;
+  pathSuffix?: string;
 }
 
 const LOCALE_LABELS: Record<Locale, string> = {
@@ -13,7 +14,7 @@ const LOCALE_LABELS: Record<Locale, string> = {
   en: "English",
 };
 
-export function Footer({ lang, dict }: FooterProps) {
+export function Footer({ lang, dict, pathSuffix = "" }: FooterProps) {
   return (
     <footer className="border-t border-white/10 bg-[#06080c] pt-10 pb-24 sm:pb-10">
       <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
@@ -31,7 +32,7 @@ export function Footer({ lang, dict }: FooterProps) {
             {LOCALES.map((loc) => (
               <Link
                 key={loc}
-                href={`/${loc}`}
+                href={`/${loc}${pathSuffix}`}
                 aria-current={loc === lang ? "page" : undefined}
                 className={`rounded-lg px-2.5 py-1 font-medium transition-colors ${
                   loc === lang

@@ -11,6 +11,7 @@ import { BrandLogo } from "./BrandLogo";
 interface HeaderProps {
   lang: Locale;
   dict: Dictionary;
+  pathSuffix?: string;
 }
 
 const LOCALE_LABELS: Record<Locale, string> = {
@@ -19,18 +20,19 @@ const LOCALE_LABELS: Record<Locale, string> = {
   en: "EN",
 };
 
-export function Header({ lang, dict }: HeaderProps) {
+export function Header({ lang, dict, pathSuffix = "" }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const whatsappUrl = buildWhatsappUrl(dict.hero.whatsappPrefill);
+  const homePrefix = pathSuffix ? `/${lang}` : "";
 
   const navLinks = [
-    { href: "#services", label: dict.nav.services },
-    { href: "#process", label: dict.nav.process },
-    { href: "#cases", label: dict.nav.cases },
-    { href: "#master", label: dict.nav.master },
-    { href: "#faq", label: dict.nav.faq },
-    { href: "#b2b", label: dict.nav.b2b },
-    { href: "#contacts", label: dict.nav.contacts },
+    { href: `${homePrefix}#services`, label: dict.nav.services },
+    { href: `${homePrefix}#process`, label: dict.nav.process },
+    { href: `${homePrefix}#cases`, label: dict.nav.cases },
+    { href: `${homePrefix}#master`, label: dict.nav.master },
+    { href: `${homePrefix}#faq`, label: dict.nav.faq },
+    { href: `${homePrefix}#b2b`, label: dict.nav.b2b },
+    { href: `${homePrefix}#contacts`, label: dict.nav.contacts },
   ];
 
   return (
@@ -89,8 +91,8 @@ export function Header({ lang, dict }: HeaderProps) {
       {/* Main sticky navigation bar */}
       <header className="sticky top-0 z-50 border-b border-white/10 bg-[#080a0f]/88 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-3 sm:gap-4 sm:px-6 lg:px-8">
-          <a
-            href="#top"
+          <Link
+            href={pathSuffix ? `/${lang}` : "#top"}
             className="flex min-w-0 items-center gap-2.5 text-sm font-semibold tracking-tight text-white"
           >
             <BrandLogo className="h-9 w-9 shrink-0 sm:h-10 sm:w-10" />
@@ -102,7 +104,7 @@ export function Header({ lang, dict }: HeaderProps) {
                 {SITE_CONFIG.address.city} · 350 ₾+
               </span>
             </span>
-          </a>
+          </Link>
 
           <nav
             aria-label="Primary"
@@ -130,7 +132,7 @@ export function Header({ lang, dict }: HeaderProps) {
                 return (
                   <Link
                     key={loc}
-                    href={`/${loc}`}
+                    href={`/${loc}${pathSuffix}`}
                     aria-current={isCurrent ? "page" : undefined}
                     className={`rounded-md px-1.5 py-1 text-[11px] font-semibold transition-colors sm:px-2 sm:text-xs ${
                       isCurrent
@@ -145,7 +147,7 @@ export function Header({ lang, dict }: HeaderProps) {
             </div>
 
             <a
-              href="#photo-estimate"
+              href={`${homePrefix}#photo-estimate`}
               className="hidden items-center gap-1.5 whitespace-nowrap rounded-xl bg-amber-400 px-3.5 py-2 text-xs font-bold text-slate-950 shadow-sm shadow-amber-500/20 transition-colors hover:bg-amber-300 sm:inline-flex"
             >
               <Camera className="h-3.5 w-3.5" aria-hidden="true" />
@@ -196,7 +198,7 @@ export function Header({ lang, dict }: HeaderProps) {
                 <span>{SITE_CONFIG.contacts.phoneDisplay}</span>
               </a>
               <a
-                href="#photo-estimate"
+                href={`${homePrefix}#photo-estimate`}
                 onClick={() => setMenuOpen(false)}
                 className="flex w-full items-center justify-center gap-2 rounded-xl bg-amber-400 px-4 py-3 text-sm font-bold text-slate-950"
               >

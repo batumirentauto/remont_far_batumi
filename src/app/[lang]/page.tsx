@@ -35,7 +35,7 @@ export default async function HomePage({
       <main>
         <Hero lang={lang} dict={dict} />
         <WhyNow dict={dict} />
-        <Services dict={dict} />
+        <Services lang={lang} dict={dict} />
         <StylingSection dict={dict} />
         <Process dict={dict} />
         <CasesSection dict={dict} />
