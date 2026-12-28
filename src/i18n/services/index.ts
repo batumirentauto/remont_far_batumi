@@ -1,12 +1,19 @@
 import type { Locale } from "@/config/site";
+import { biledPage } from "./biled";
 import { defoggingPage } from "./defogging";
 import type { ServicePageData } from "./types";
 
-export const SERVICE_SLUGS = ["defogging"] as const;
+export const SERVICE_SLUGS = ["defogging", "bi-led"] as const;
 export type ServiceSlug = (typeof SERVICE_SLUGS)[number];
 
 const SERVICE_REGISTRY: Record<ServiceSlug, Record<Locale, ServicePageData>> = {
   defogging: defoggingPage,
+  "bi-led": biledPage,
+};
+
+const CARD_ID_TO_SLUG: Record<string, ServiceSlug> = {
+  defogging: "defogging",
+  biled: "bi-led",
 };
 
 export const SERVICE_DETAILS_LABEL: Record<Locale, string> = {
@@ -17,6 +24,10 @@ export const SERVICE_DETAILS_LABEL: Record<Locale, string> = {
 
 export function isValidServiceSlug(value: string): value is ServiceSlug {
   return (SERVICE_SLUGS as readonly string[]).includes(value);
+}
+
+export function getServiceSlugForCard(cardId: string): ServiceSlug | null {
+  return CARD_ID_TO_SLUG[cardId] ?? null;
 }
 
 export function getServicePage(

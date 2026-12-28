@@ -134,7 +134,7 @@ export default async function ServiceDetailPage({
     offers: {
       "@type": "Offer",
       priceCurrency: "GEL",
-      price: String(SITE_CONFIG.basePriceGel),
+      ...(slug === "defogging" ? { price: String(SITE_CONFIG.basePriceGel) } : {}),
       url: pageUrl,
       availability: "https://schema.org/InStock",
     },
