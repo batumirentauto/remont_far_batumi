@@ -140,6 +140,8 @@ export const biledPage: Record<Locale, ServicePageData> = {
       subtitle:
         "Цена зависит от модели автомобиля, типа герметика (разборная или «неразборная» фара), выбранных линз и необходимости замены стёкол. Предоплата за работу не берётся — только за заказ запчастей.",
       basePrice: "расчёт по авто",
+      priceHint:
+        "Базовая работа по разборке и сборке — от 350 ₾. Итоговая сумма зависит от выбранных линз и модели авто.",
       includedTitle: "Что входит в установку под ключ:",
       included: [
         "Помощь с подбором и заказом Bi-LED линз (или установка ваших)",
@@ -152,6 +154,7 @@ export const biledPage: Record<Locale, ServicePageData> = {
       honestNote:
         "Оплата картой через POS-терминал, переводом или наличными после того, как вы сами увидите готовый свет. Гарантия 1 год на герметичность шва (для живого корпуса).",
     },
+    showBiLedVideos: true,
     faq: {
       eyebrow: "Частые вопросы",
       title: "Вопросы по установке Bi-LED линз в Батуми",
@@ -319,6 +322,8 @@ export const biledPage: Record<Locale, ServicePageData> = {
       subtitle:
         "ფასი დამოკიდებულია მანქანის მოდელზე, ჰერმეტიკის ტიპზე, შერჩეულ ლინზებზე და მინის მდგომარეობაზე. სამუშაოზე წინასწარ გადახდა არ არის საჭირო.",
       basePrice: "ავტოს მიხედვით",
+      priceHint:
+        "საბაზისო დაშლა-აწყობა — 350 ₾-დან. საბოლოო ფასი დამოკიდებულია არჩეულ ლინზებსა და ავტოს მოდელზე.",
       includedTitle: "რა შედის სრულ მომსახურებაში:",
       included: [
         "დახმარება Bi-LED ლინზების შერჩევასა და შეკვეთაში",
@@ -331,6 +336,7 @@ export const biledPage: Record<Locale, ServicePageData> = {
       honestNote:
         "გადახდა ბარათით (POS-ტერმინალი), გადარიცხვით ან ნაღდით შედეგის ნახვის შემდეგ. 1 წლიანი გარანტია ჰერმეტულობაზე.",
     },
+    showBiLedVideos: true,
     faq: {
       eyebrow: "ხშირი კითხვები",
       title: "კითხვები Bi-LED ლინზების დაყენებაზე",
@@ -502,6 +508,8 @@ export const biledPage: Record<Locale, ServicePageData> = {
       subtitle:
         "Pricing depends on your car model, sealant type (butyl vs. permaseal), chosen Bi-LED modules, and whether new lenses are needed. No upfront prepayment for labor — only for ordered parts.",
       basePrice: "by car model",
+      priceHint:
+        "Base disassembly & resealing labor starts from 350 ₾. Final total depends on chosen lenses and car model.",
       includedTitle: "Included in a turnkey retrofit:",
       included: [
         "Guidance choosing & ordering Bi-LED lenses (or installing yours)",
@@ -514,6 +522,7 @@ export const biledPage: Record<Locale, ServicePageData> = {
       honestNote:
         "Pay by card (POS terminal), bank transfer, or cash only after seeing the finished beam. Backed by a 1-year seal watertightness warranty on intact housings.",
     },
+    showBiLedVideos: true,
     faq: {
       eyebrow: "FAQ",
       title: "Bi-LED Retrofit Questions",

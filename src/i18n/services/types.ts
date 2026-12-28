@@ -75,10 +75,12 @@ export interface ServicePageData {
     title: string;
     subtitle: string;
     basePrice: string;
+    priceHint?: string;
     includedTitle: string;
     included: string[];
     honestNote: string;
   };
+  showBiLedVideos?: boolean;
   faq: {
     eyebrow: string;
     title: string;
