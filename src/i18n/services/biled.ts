@@ -33,7 +33,7 @@ export const biledPage: Record<Locale, ServicePageData> = {
       titleAccent: "уверенный ночной свет и чёткая СТГ за 1 день",
       subtitle:
         "Заменяем выгоревшие штатные ксеноновые/галогеновые модули или слабый рефлекторный свет на современные Bi-LED линзы. Ровная светотеневая граница без ослепления встречных водителей, решение вопроса с ошибками на приборной панели и прохождение техосмотра (PTI) в Грузии.",
-      priceValue: "по авто",
+      priceValue: "По авто",
       priceLabel: "подбор линз под вашу оптику",
       durationValue: "1 день*",
       durationLabel: "при наличии линз · тест во дворе",
@@ -139,7 +139,7 @@ export const biledPage: Record<Locale, ServicePageData> = {
       title: "От чего зависит стоимость установки Bi-LED линз",
       subtitle:
         "Цена зависит от модели автомобиля, типа герметика (разборная или «неразборная» фара), выбранных линз и необходимости замены стёкол. Предоплата за работу не берётся — только за заказ запчастей.",
-      basePrice: "расчёт по авто",
+      basePrice: "Расчёт по авто",
       priceHint:
         "Базовая работа по разборке и сборке — от 350 ₾. Итоговая сумма зависит от выбранных линз и модели авто.",
       includedTitle: "Что входит в установку под ключ:",
@@ -401,7 +401,7 @@ export const biledPage: Record<Locale, ServicePageData> = {
       titleAccent: "Crisp Night Visibility & PTI Ready in 1 Day",
       subtitle:
         "We replace burned-out factory xenon/halogen projectors or weak reflector headlights with modern Bi-LED lenses. You get a razor-sharp cutoff line without blinding oncoming drivers, clean dashboard diagnostics, and full compliance with Georgia's PTI technical inspection.",
-      priceValue: "by model",
+      priceValue: "By model",
       priceLabel: "tailored to your headlight type",
       durationValue: "1 day*",
       durationLabel: "when lenses are in stock · yard test",
@@ -507,7 +507,7 @@ export const biledPage: Record<Locale, ServicePageData> = {
       title: "What Determines Bi-LED Retrofit Pricing",
       subtitle:
         "Pricing depends on your car model, sealant type (butyl vs. permaseal), chosen Bi-LED modules, and whether new lenses are needed. No upfront prepayment for labor — only for ordered parts.",
-      basePrice: "by car model",
+      basePrice: "By car model",
       priceHint:
         "Base disassembly & resealing labor starts from 350 ₾. Final total depends on chosen lenses and car model.",
       includedTitle: "Included in a turnkey retrofit:",
