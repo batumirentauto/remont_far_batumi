@@ -2,21 +2,29 @@ import type { Locale } from "@/config/site";
 import { biledPage } from "./biled";
 import { defoggingPage } from "./defogging";
 import { drlRepairPage } from "./drl-repair";
+import { usImportRebuildPage } from "./us-import-rebuild";
 import type { ServicePageData } from "./types";
 
-export const SERVICE_SLUGS = ["defogging", "bi-led", "drl-repair"] as const;
+export const SERVICE_SLUGS = [
+  "defogging",
+  "bi-led",
+  "drl-repair",
+  "us-import-rebuild",
+] as const;
 export type ServiceSlug = (typeof SERVICE_SLUGS)[number];
 
 const SERVICE_REGISTRY: Record<ServiceSlug, Record<Locale, ServicePageData>> = {
   defogging: defoggingPage,
   "bi-led": biledPage,
   "drl-repair": drlRepairPage,
+  "us-import-rebuild": usImportRebuildPage,
 };
 
 const CARD_ID_TO_SLUG: Record<string, ServiceSlug> = {
   defogging: "defogging",
   biled: "bi-led",
   drl: "drl-repair",
+  rebuild: "us-import-rebuild",
 };
 
 export const SERVICE_DETAILS_LABEL: Record<Locale, string> = {
